@@ -68,7 +68,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
     st.subheader("สรุปคำสั่งซื้อ")
 
     st.write("ชื่อผู้ซื้อ:",name)
-    st.write("เมนูที่เลือก:",name)
+    st.write("เมนูที่เลือก:",ticket)
     st.write("จำนวน:",quantity,"แก้ว")
     st.write("ราคาต่อชิ้น:",price,"บาท")
 
