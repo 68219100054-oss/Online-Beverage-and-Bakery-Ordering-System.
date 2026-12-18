@@ -69,7 +69,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
 
     st.write("ชื่อผู้ซื้อ:",name)
     st.write("เมนูที่เลือก:",name)
-    st.write("จำนวน:",quantity,"ใบ")
+    st.write("จำนวน:",quantity,"แก้ว")
     st.write("ราคาต่อชิ้น:",price,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
